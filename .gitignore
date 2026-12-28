@@ -1,0 +1,9 @@
+*.exe
+*.dll
+*.h
+pc3_relay_linux
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
